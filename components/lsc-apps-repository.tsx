@@ -58,9 +58,9 @@ export function LscAppsRepository() {
             type="text"
             value={search}
             onChange={(e) => setSearch(e.target.value)}
-            placeholder="Search Lone Star College apps (e.g. BIOL 2401, LP2, Exam, Maternity, NotebookLM)..."
+            placeholder="Search all apps (e.g. BIOL 2401, LP2, Exam, Maternity, NotebookLM)..."
             className="w-full rounded-lg border border-white/10 bg-zinc-950/80 py-2.5 pl-10 pr-4 text-sm text-white placeholder:text-zinc-500 focus:border-white/25 focus:outline-none transition-colors"
-            aria-label="Search Lone Star College live apps"
+            aria-label="Search all live apps"
           />
         </div>
 
@@ -144,7 +144,7 @@ export function LscAppsRepository() {
       {/* Apps Grid */}
       {visibleApps.length === 0 ? (
         <div className="rounded-lg border border-white/10 bg-white/[0.03] p-10 text-center text-sm text-zinc-400">
-          No Lone Star College apps match your current filter.
+          No apps match your current filter.
         </div>
       ) : (
         <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2 lg:grid-cols-3">
@@ -200,7 +200,7 @@ export function LscAppsRepository() {
           >
             {showAll
               ? `Show Fewer Apps`
-              : `Show All ${filteredApps.length} Lone Star College Apps`}
+              : `Show All ${filteredApps.length} Apps`}
           </button>
         </div>
       )}

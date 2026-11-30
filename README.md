@@ -1,3 +1,8 @@
+# Dr. Victor Garcia M — Portfolio
+
+- **Live site:** https://portfolio-vhgm.netlify.app
+- **Netlify project:** https://app.netlify.com/projects/portfolio-vhgm
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
