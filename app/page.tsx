@@ -24,6 +24,7 @@ import { BentoGrid } from "@/components/bento-grid";
 import { LscAppsRepository } from "@/components/lsc-apps-repository";
 import { Timeline } from "@/components/timeline";
 import { ResumeModal } from "@/components/resume-modal";
+import { ThemeToggle } from "@/components/theme-toggle";
 import { Dock, DockItem } from "@/components/magicui/dock";
 
 export default function Home() {
@@ -71,10 +72,10 @@ export default function Home() {
   } as const;
 
   return (
-    <div className="relative min-h-screen bg-[hsl(var(--background))] text-[hsl(var(--foreground))] selection:bg-white/15 selection:text-white pb-24">
+    <div className="relative min-h-screen bg-[hsl(var(--background))] text-[hsl(var(--foreground))] pb-24">
       {/* Immersive Hero Background */}
       <div className="absolute inset-0 h-[100dvh] w-full overflow-hidden">
-        <Particles className="absolute inset-0 z-0" quantity={40} />
+        <Particles className="hero-particles absolute inset-0 z-0" quantity={40} />
         <RetroGrid className="z-0" />
         <div className="absolute inset-y-0 right-0 z-0 hidden w-[58vw] max-w-5xl md:block">
           <Image
@@ -83,7 +84,7 @@ export default function Home() {
             fill
             priority
             aria-hidden="true"
-            className="object-cover object-center opacity-[0.33] mix-blend-screen grayscale"
+            className="hero-portrait object-cover object-center opacity-[0.33] mix-blend-screen grayscale"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-[hsl(var(--background))] via-[hsl(var(--background)/0.55)] to-transparent" />
           <div className="absolute inset-0 bg-gradient-to-b from-[hsl(var(--background)/0.40)] via-transparent to-[hsl(var(--background))]" />
@@ -92,29 +93,32 @@ export default function Home() {
       </div>
 
       {/* Sticky Header Nav */}
-      <header className="fixed top-0 w-full z-50 bg-[hsl(var(--background)/0.72)] border-b border-white/10 backdrop-blur-md">
-        <div className="max-w-7xl mx-auto px-6 md:px-12 py-4 flex justify-between items-center">
-          <div className="flex items-center gap-2">
-            <BookOpen size={22} className="text-zinc-400" />
-            <span className="font-display font-extrabold text-sm uppercase tracking-wider text-white">
+      <header className="fixed top-0 w-full z-50 bg-[hsl(var(--background)/0.72)] border-b border-tint/10 backdrop-blur-md">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-12 py-3 flex justify-between items-center gap-3">
+          <div className="flex min-w-0 items-center gap-2">
+            <BookOpen size={22} className="shrink-0 text-muted" />
+            <span className="font-display font-extrabold text-xs sm:text-sm uppercase tracking-wider text-heading">
               Dr. Victor Garcia M
             </span>
           </div>
-          <div className="hidden md:flex items-center gap-8 text-xs uppercase font-bold tracking-wider text-zinc-400">
-            <a href="#about" className="hover:text-white transition-colors">About</a>
-            <a href="#works" className="hover:text-white transition-colors">Selected Works</a>
-            <a href="#free-apps" className="hover:text-white transition-colors">Free Apps</a>
-            <a href="#lsc-apps" className="hover:text-white transition-colors">All Apps</a>
-            <a href="#experience" className="hover:text-white transition-colors">Experience</a>
-            <a href="#contact" className="hover:text-white transition-colors">Contact</a>
+          <div className="hidden xl:flex items-center gap-6 text-xs uppercase font-bold tracking-wider text-muted">
+            <a href="#about" className="hover:text-heading transition-colors">About</a>
+            <a href="#works" className="hover:text-heading transition-colors">Selected Works</a>
+            <a href="#free-apps" className="hover:text-heading transition-colors">Free Apps</a>
+            <a href="#lsc-apps" className="hover:text-heading transition-colors">All Apps</a>
+            <a href="#experience" className="hover:text-heading transition-colors">Experience</a>
+            <a href="#contact" className="hover:text-heading transition-colors">Contact</a>
           </div>
-          <button
-            onClick={() => setIsResumeOpen(true)}
-            className="flex items-center gap-1.5 rounded-lg border border-white/10 px-4 py-2 text-xs font-semibold text-zinc-300 hover:text-white hover:bg-white/10 transition-all"
-          >
-            <Paperclip size={14} />
-            Quick CV
-          </button>
+          <div className="flex shrink-0 items-center gap-2">
+            <ThemeToggle />
+            <button
+              onClick={() => setIsResumeOpen(true)}
+              className="flex items-center gap-1.5 rounded-lg border border-tint/10 min-h-11 px-3 py-2 text-xs font-semibold text-copy hover:text-heading hover:bg-tint/10 transition-all"
+            >
+              <Paperclip size={14} />
+              Quick CV
+            </button>
+          </div>
         </div>
       </header>
 
@@ -126,16 +130,16 @@ export default function Home() {
           transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
           className="max-w-4xl space-y-7"
         >
-          <div className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.06] px-4 py-1.5 text-xs font-semibold text-zinc-300 tracking-wide uppercase">
+          <div className="inline-flex items-center gap-1.5 rounded-full border border-tint/10 bg-tint/[0.06] px-4 py-1.5 text-xs font-semibold text-copy tracking-wide uppercase">
             <Sparkle size={12} className="text-[hsl(var(--accent))] animate-pulse" />
             Vitruvian Strategist / Clinician-Educator
           </div>
 
-          <h1 className="font-display text-5xl md:text-7xl font-extrabold tracking-tight text-white leading-[0.96]">
+          <h1 className="font-display text-5xl md:text-7xl font-extrabold tracking-tight text-heading leading-[0.96]">
             {biography.name}
           </h1>
 
-          <p className="text-base md:text-lg text-zinc-400 max-w-xl mx-auto leading-relaxed font-medium">
+          <p className="text-base md:text-lg text-muted max-w-xl mx-auto leading-relaxed font-medium">
             A clinician-educator hybrid bridging medical expertise, Anatomy & Physiology instruction, AI systems, and interactive learning frameworks for health science students.
           </p>
 
@@ -145,16 +149,16 @@ export default function Home() {
             </a>
             <button
               onClick={() => setIsResumeOpen(true)}
-              className="px-6 py-3 rounded-lg border border-white/10 bg-white/[0.04] text-zinc-300 hover:text-white hover:bg-white/10 transition-all font-semibold text-xs tracking-wide uppercase"
+              className="px-6 py-3 rounded-lg border border-tint/10 bg-tint/[0.04] text-copy hover:text-heading hover:bg-tint/10 transition-all font-semibold text-xs tracking-wide uppercase"
             >
               Academic Profile
             </button>
           </div>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-3 pt-8 text-left">
             {["30+ Years", "22 Publications", "5 Core Courses", "EN / ES"].map((stat) => (
-              <div key={stat} className="rounded-lg border border-white/10 bg-white/[0.04] px-4 py-3">
-                <span className="block text-lg font-display font-bold text-white">{stat}</span>
-                <span className="text-[10px] uppercase tracking-wider text-zinc-500">Credential Signal</span>
+              <div key={stat} className="rounded-lg border border-tint/10 bg-tint/[0.04] px-4 py-3">
+                <span className="block text-lg font-display font-bold text-heading">{stat}</span>
+                <span className="text-[10px] uppercase tracking-wider text-subtle">Credential Signal</span>
               </div>
             ))}
           </div>
@@ -162,10 +166,10 @@ export default function Home() {
       </section>
 
       {/* Profile & Biography Section */}
-      <motion.section {...sectionMotion} id="about" className="relative z-10 max-w-7xl mx-auto px-6 md:px-12 py-32 border-t border-white/10">
+      <motion.section {...sectionMotion} id="about" className="relative z-10 max-w-7xl mx-auto px-6 md:px-12 py-32 border-t border-tint/10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
           <div className="lg:col-span-4 space-y-6">
-            <div className="relative aspect-square w-full rounded-lg border border-white/10 overflow-hidden bg-white/[0.04]">
+            <div className="relative aspect-square w-full rounded-lg border border-tint/10 overflow-hidden bg-tint/[0.04]">
               <Image
                 src={biography.profileImage}
                 alt={biography.name}
@@ -174,12 +178,12 @@ export default function Home() {
               />
             </div>
             <div className="space-y-3">
-              <h3 className="text-sm font-bold uppercase tracking-wider text-zinc-400">Credentials</h3>
+              <h3 className="text-sm font-bold uppercase tracking-wider text-muted">Credentials</h3>
               <div className="flex flex-wrap gap-2">
                 {biography.titles.map((title) => (
                   <span
                     key={title}
-                    className="rounded-lg bg-white/[0.04] border border-white/10 px-3 py-1.5 text-xs text-zinc-400 font-semibold"
+                    className="rounded-lg bg-tint/[0.04] border border-tint/10 px-3 py-1.5 text-xs text-muted font-semibold"
                   >
                     {title}
                   </span>
@@ -190,25 +194,25 @@ export default function Home() {
 
           <div className="lg:col-span-8 space-y-8">
             <div className="space-y-4">
-              <span className="text-xs font-bold uppercase tracking-[0.2em] text-zinc-500">Academic Profile</span>
-              <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight text-white">Biography</h2>
-              <p className="text-sm md:text-base text-zinc-400 leading-relaxed font-medium whitespace-pre-line">
+              <span className="text-xs font-bold uppercase tracking-[0.2em] text-subtle">Academic Profile</span>
+              <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight text-heading">Biography</h2>
+              <p className="text-sm md:text-base text-muted leading-relaxed font-medium whitespace-pre-line">
                 {biography.fullBio}
               </p>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
               {biography.achievements.map((achievement) => (
-                <div key={achievement} className="rounded-lg border border-white/10 bg-white/[0.035] p-4 text-sm text-zinc-300 leading-relaxed">
+                <div key={achievement} className="rounded-lg border border-tint/10 bg-tint/[0.035] p-4 text-sm text-copy leading-relaxed">
                   {achievement}
                 </div>
               ))}
             </div>
 
-            <div className="space-y-4 border-t border-white/10 pt-8">
-              <span className="text-xs font-bold uppercase tracking-[0.2em] text-zinc-500">Pedagogy</span>
-              <h3 className="font-display text-xl font-bold tracking-tight text-white">Teaching Philosophy</h3>
-              <p className="text-sm text-zinc-400 leading-relaxed font-medium">
+            <div className="space-y-4 border-t border-tint/10 pt-8">
+              <span className="text-xs font-bold uppercase tracking-[0.2em] text-subtle">Pedagogy</span>
+              <h3 className="font-display text-xl font-bold tracking-tight text-heading">Teaching Philosophy</h3>
+              <p className="text-sm text-muted leading-relaxed font-medium">
                 {biography.teachingPhilosophy}
               </p>
             </div>
@@ -217,18 +221,18 @@ export default function Home() {
       </motion.section>
 
       {/* Selected Works Bento Grid */}
-      <motion.section {...sectionMotion} id="works" className="relative z-10 max-w-7xl mx-auto px-6 md:px-12 py-32 border-t border-white/10">
+      <motion.section {...sectionMotion} id="works" className="relative z-10 max-w-7xl mx-auto px-6 md:px-12 py-32 border-t border-tint/10">
         <div className="mb-16 flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
           <div className="max-w-3xl space-y-4">
-            <span className="text-xs font-bold uppercase tracking-[0.2em] text-zinc-500">Portfolio of Work</span>
-            <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight text-white">Selected Works</h2>
-            <p className="text-sm text-zinc-400 font-medium leading-relaxed">
+            <span className="text-xs font-bold uppercase tracking-[0.2em] text-subtle">Portfolio of Work</span>
+            <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight text-heading">Selected Works</h2>
+            <p className="text-sm text-muted font-medium leading-relaxed">
               Featured Lone Star College apps and digital projects rotating in a continuous showcase. Open any live app directly or browse the full repository below.
             </p>
           </div>
           <a
             href={selectedWorksUrl}
-            className="inline-flex w-fit items-center gap-2 rounded-lg border border-white/10 bg-white/[0.04] px-4 py-3 text-xs font-bold uppercase tracking-wider text-zinc-300 transition-colors hover:bg-white/10 hover:text-white"
+            className="inline-flex w-fit items-center gap-2 rounded-lg border border-tint/10 bg-tint/[0.04] px-4 py-3 text-xs font-bold uppercase tracking-wider text-copy transition-colors hover:bg-tint/10 hover:text-heading"
           >
             View All Apps
             <ArrowRight size={15} />
@@ -239,9 +243,9 @@ export default function Home() {
 
       <motion.section {...sectionMotion} id="free-apps" className="relative z-10 max-w-7xl mx-auto px-6 md:px-12 pb-32">
         <div className="mb-10 max-w-3xl space-y-4">
-          <span className="text-xs font-bold uppercase tracking-[0.2em] text-zinc-500">Free Access</span>
-          <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight text-white">Free Miniapps</h2>
-          <p className="text-sm text-zinc-400 font-medium leading-relaxed">
+          <span className="text-xs font-bold uppercase tracking-[0.2em] text-subtle">Free Access</span>
+          <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight text-heading">Free Miniapps</h2>
+          <p className="text-sm text-muted font-medium leading-relaxed">
             Open tools and learning miniapps available for students, educators, and professional workflows.
           </p>
         </div>
@@ -252,11 +256,11 @@ export default function Home() {
               href={app.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="group flex min-h-44 flex-col justify-between rounded-lg border border-white/10 bg-white/[0.035] p-5 transition-all duration-300 hover:-translate-y-1 hover:border-white/20 hover:bg-white/[0.055]"
+              className="group flex min-h-44 flex-col justify-between rounded-lg border border-tint/10 bg-tint/[0.035] p-5 transition-all duration-300 hover:-translate-y-1 hover:border-tint/20 hover:bg-tint/[0.055]"
             >
               <div>
-                <h3 className="font-display text-lg font-bold tracking-tight text-white">{app.title}</h3>
-                <p className="mt-3 text-xs font-medium leading-relaxed text-zinc-400">{app.description}</p>
+                <h3 className="font-display text-lg font-bold tracking-tight text-heading">{app.title}</h3>
+                <p className="mt-3 text-xs font-medium leading-relaxed text-muted">{app.description}</p>
               </div>
               <span className="mt-5 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[hsl(var(--accent))]">
                 Open App
@@ -268,11 +272,11 @@ export default function Home() {
       </motion.section>
 
       {/* Lone Star College Live Apps Repository */}
-      <motion.section {...sectionMotion} id="lsc-apps" className="relative z-10 max-w-7xl mx-auto px-6 md:px-12 pb-32 pt-8 border-t border-white/10">
+      <motion.section {...sectionMotion} id="lsc-apps" className="relative z-10 max-w-7xl mx-auto px-6 md:px-12 pb-32 pt-8 border-t border-tint/10">
         <div className="mb-10 max-w-3xl space-y-4 pt-16">
-          <span className="text-xs font-bold uppercase tracking-[0.2em] text-zinc-500">Live Apps Repository</span>
-          <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight text-white">All Apps</h2>
-          <p className="text-sm text-zinc-400 font-medium leading-relaxed">
+          <span className="text-xs font-bold uppercase tracking-[0.2em] text-subtle">Live Apps Repository</span>
+          <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight text-heading">All Apps</h2>
+          <p className="text-sm text-muted font-medium leading-relaxed">
             Complete directory of live study guides, lab practical atlases, progress trackers, exam prep tools, and AI initiatives built for Lone Star College and beyond across Netlify, Vercel and Lovable.
           </p>
         </div>
@@ -280,23 +284,23 @@ export default function Home() {
       </motion.section>
 
       {/* Tech Stack Marquee Section */}
-      <motion.section {...sectionMotion} className="relative z-10 border-y border-white/10 bg-white/[0.025] py-16 overflow-hidden">
+      <motion.section {...sectionMotion} className="relative z-10 border-y border-tint/10 bg-tint/[0.025] py-16 overflow-hidden">
         <div className="max-w-7xl mx-auto px-6 md:px-12 mb-8 text-center">
-          <span className="text-xs font-bold uppercase tracking-[0.2em] text-zinc-500">Syllabus & Systems</span>
-          <h3 className="font-display text-xl font-bold tracking-tight text-white mt-1">Tools & Technology Integration</h3>
+          <span className="text-xs font-bold uppercase tracking-[0.2em] text-subtle">Syllabus & Systems</span>
+          <h3 className="font-display text-xl font-bold tracking-tight text-heading mt-1">Tools & Technology Integration</h3>
         </div>
         <div className="flex gap-8 justify-center flex-wrap max-w-5xl mx-auto px-6">
           {techStack.map((group) => (
             <div
               key={group.category}
-              className="flex-1 min-w-[250px] border border-white/10 bg-[hsl(var(--surface)/0.72)] rounded-lg p-5"
+              className="flex-1 min-w-[250px] border border-tint/10 bg-[hsl(var(--surface)/0.72)] rounded-lg p-5"
             >
-              <h4 className="text-xs font-bold uppercase tracking-wider text-zinc-400 mb-3">{group.category}</h4>
+              <h4 className="text-xs font-bold uppercase tracking-wider text-muted mb-3">{group.category}</h4>
               <div className="flex flex-wrap gap-1.5">
                 {group.items.map((item) => (
                   <span
                     key={item}
-                    className="rounded-lg bg-zinc-900 border border-zinc-800/60 px-2.5 py-1 text-xs text-zinc-300 font-semibold"
+                    className="rounded-lg bg-panel border border-panel-border/60 px-2.5 py-1 text-xs text-copy font-semibold"
                   >
                     {item}
                   </span>
@@ -310,75 +314,75 @@ export default function Home() {
       {/* Experience Timeline */}
       <motion.section {...sectionMotion} id="experience" className="relative z-10 max-w-7xl mx-auto px-6 md:px-12 py-32">
         <div className="max-w-3xl mb-16 space-y-4 text-center md:text-left mx-auto">
-          <span className="text-xs font-bold uppercase tracking-[0.2em] text-zinc-500">Trajectory</span>
-          <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight text-white">Professional Experience</h2>
+          <span className="text-xs font-bold uppercase tracking-[0.2em] text-subtle">Trajectory</span>
+          <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight text-heading">Professional Experience</h2>
         </div>
         <Timeline />
       </motion.section>
 
       {/* Contact Section */}
-      <motion.section {...sectionMotion} id="contact" className="relative z-10 max-w-4xl mx-auto px-6 py-32 border-t border-white/10">
+      <motion.section {...sectionMotion} id="contact" className="relative z-10 max-w-4xl mx-auto px-6 py-32 border-t border-tint/10">
         <div className="text-center mb-16 space-y-4">
-          <span className="text-xs font-bold uppercase tracking-[0.2em] text-zinc-500">Inquiries</span>
-          <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight text-white">Get in Touch</h2>
-          <p className="text-sm text-zinc-400 max-w-md mx-auto leading-relaxed font-medium">
+          <span className="text-xs font-bold uppercase tracking-[0.2em] text-subtle">Inquiries</span>
+          <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight text-heading">Get in Touch</h2>
+          <p className="text-sm text-muted max-w-md mx-auto leading-relaxed font-medium">
             Contact Dr. Victor Garcia M regarding academic programs, educational technology consulting, AI systems, or clinical training integrations.
           </p>
         </div>
 
-        <div className="border border-white/10 rounded-lg p-8 bg-white/[0.04] backdrop-blur-sm">
+        <div className="border border-tint/10 rounded-lg p-8 bg-tint/[0.04] backdrop-blur-sm">
           {formSubmitted ? (
             <motion.div
               initial={{ opacity: 0, scale: 0.95 }}
               animate={{ opacity: 1, scale: 1 }}
               className="text-center py-12 space-y-3"
             >
-              <h3 className="text-lg font-bold text-white uppercase tracking-wider">Message Received</h3>
-              <p className="text-sm text-zinc-400 font-medium">Thank you. Dr. Victor Garcia M will respond shortly.</p>
+              <h3 className="text-lg font-bold text-heading uppercase tracking-wider">Message Received</h3>
+              <p className="text-sm text-muted font-medium">Thank you. Dr. Victor Garcia M will respond shortly.</p>
             </motion.div>
           ) : (
             <form onSubmit={handleFormSubmit} className="space-y-6">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div className="space-y-2">
-                  <label htmlFor="name" className="text-xs font-bold uppercase tracking-wider text-zinc-400">Name</label>
+                  <label htmlFor="name" className="text-xs font-bold uppercase tracking-wider text-muted">Name</label>
                   <input
                     id="name"
                     type="text"
                     required
                     value={formState.name}
                     onChange={(e) => setFormState({ ...formState, name: e.target.value })}
-                    className="w-full bg-zinc-950 border border-zinc-800 rounded-lg px-4 py-3 text-sm text-white focus:outline-none focus:border-zinc-700 transition-all font-medium"
+                    className="w-full bg-panel-deep border border-panel-border rounded-lg px-4 py-3 text-sm text-heading focus:outline-none focus:border-panel-border-hover transition-all font-medium"
                     placeholder="Dr. Jane Doe"
                   />
                 </div>
                 <div className="space-y-2">
-                  <label htmlFor="email" className="text-xs font-bold uppercase tracking-wider text-zinc-400">Email Address</label>
+                  <label htmlFor="email" className="text-xs font-bold uppercase tracking-wider text-muted">Email Address</label>
                   <input
                     id="email"
                     type="email"
                     required
                     value={formState.email}
                     onChange={(e) => setFormState({ ...formState, email: e.target.value })}
-                    className="w-full bg-zinc-950 border border-zinc-800 rounded-lg px-4 py-3 text-sm text-white focus:outline-none focus:border-zinc-700 transition-all font-medium"
+                    className="w-full bg-panel-deep border border-panel-border rounded-lg px-4 py-3 text-sm text-heading focus:outline-none focus:border-panel-border-hover transition-all font-medium"
                     placeholder="jane.doe@institution.edu"
                   />
                 </div>
               </div>
               <div className="space-y-2">
-                <label htmlFor="message" className="text-xs font-bold uppercase tracking-wider text-zinc-400">Message</label>
+                <label htmlFor="message" className="text-xs font-bold uppercase tracking-wider text-muted">Message</label>
                 <textarea
                   id="message"
                   required
                   rows={4}
                   value={formState.message}
                   onChange={(e) => setFormState({ ...formState, message: e.target.value })}
-                  className="w-full bg-zinc-950 border border-zinc-800 rounded-lg px-4 py-3 text-sm text-white focus:outline-none focus:border-zinc-700 transition-all font-medium"
+                  className="w-full bg-panel-deep border border-panel-border rounded-lg px-4 py-3 text-sm text-heading focus:outline-none focus:border-panel-border-hover transition-all font-medium"
                   placeholder="Inquire about clinical simulation setups or courses..."
                 />
               </div>
               <button
                 type="submit"
-                className="w-full flex items-center justify-center gap-2 rounded-lg bg-white text-zinc-950 hover:bg-zinc-200 py-3 text-xs font-bold tracking-widest uppercase transition-all duration-300 shadow-lg hover:shadow-xl active:scale-[0.98]"
+                className="w-full flex items-center justify-center gap-2 rounded-lg bg-tint text-inverse hover:bg-soft py-3 text-xs font-bold tracking-widest uppercase transition-all duration-300 shadow-lg hover:shadow-xl active:scale-[0.98]"
               >
                 Send Message
                 <ArrowRight size={14} />
@@ -388,10 +392,10 @@ export default function Home() {
         </div>
       </motion.section>
 
-      <footer className="relative z-10 border-t border-white/10 px-6 md:px-12 py-10">
+      <footer className="relative z-10 border-t border-tint/10 px-6 md:px-12 py-10">
         <div className="mx-auto flex max-w-7xl flex-col gap-6 md:flex-row md:items-center md:justify-between">
           <div className="flex items-center gap-4">
-            <div className="relative h-12 w-12 overflow-hidden rounded-lg border border-white/10 bg-white/[0.04]">
+            <div className="relative h-12 w-12 overflow-hidden rounded-lg border border-tint/10 bg-tint/[0.04]">
               <Image
                 src="/VHGM pic foto.PNG"
                 alt={biography.name}
@@ -401,14 +405,14 @@ export default function Home() {
               />
             </div>
             <div>
-              <p className="font-display text-sm font-bold uppercase tracking-wider text-white">{biography.name}</p>
-              <p className="mt-1 text-xs font-medium text-zinc-500">
+              <p className="font-display text-sm font-bold uppercase tracking-wider text-heading">{biography.name}</p>
+              <p className="mt-1 text-xs font-medium text-subtle">
                 Built by {biography.name} at{" "}
                 <a
                   href="https://48hours.live"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-zinc-300 underline decoration-white/20 underline-offset-4 transition-colors hover:text-white"
+                  className="text-copy underline decoration-tint/20 underline-offset-4 transition-colors hover:text-heading"
                 >
                   48hours.live
                 </a>
@@ -424,7 +428,7 @@ export default function Home() {
                   href={link.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-white/10 bg-white/[0.04] text-zinc-400 transition-colors hover:bg-white/10 hover:text-white"
+                  className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-tint/10 bg-tint/[0.04] text-muted transition-colors hover:bg-tint/10 hover:text-heading"
                   aria-label={link.label}
                   title={link.label}
                 >

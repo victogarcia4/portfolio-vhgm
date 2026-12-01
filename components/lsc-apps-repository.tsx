@@ -48,24 +48,24 @@ export function LscAppsRepository() {
   return (
     <div className="space-y-6">
       {/* Search + Platform Filter Bar */}
-      <div className="flex flex-col gap-4 rounded-lg border border-white/10 bg-white/[0.03] p-4 md:flex-row md:items-center md:justify-between">
+      <div className="flex flex-col gap-4 rounded-lg border border-tint/10 bg-tint/[0.03] p-4 md:flex-row md:items-center md:justify-between">
         <div className="relative flex-1">
           <MagnifyingGlass
             size={16}
-            className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 text-zinc-500"
+            className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 text-subtle"
           />
           <input
             type="text"
             value={search}
             onChange={(e) => setSearch(e.target.value)}
             placeholder="Search all apps (e.g. BIOL 2401, LP2, Exam, Maternity, NotebookLM)..."
-            className="w-full rounded-lg border border-white/10 bg-zinc-950/80 py-2.5 pl-10 pr-4 text-sm text-white placeholder:text-zinc-500 focus:border-white/25 focus:outline-none transition-colors"
+            className="w-full rounded-lg border border-tint/10 bg-panel-deep/80 py-2.5 pl-10 pr-4 text-sm text-heading placeholder:text-subtle focus:border-tint/25 focus:outline-none transition-colors"
             aria-label="Search all live apps"
           />
         </div>
 
         <div className="flex flex-wrap items-center gap-2">
-          <span className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-zinc-500 mr-1">
+          <span className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-subtle mr-1">
             <FunnelSimple size={13} />
             Host:
           </span>
@@ -86,11 +86,11 @@ export function LscAppsRepository() {
                 onClick={() => setSelectedPlatform(platform)}
                 className={`rounded-lg border px-3 py-1.5 text-xs font-semibold transition-all ${
                   active
-                    ? "border-[hsl(var(--accent)/0.6)] bg-[hsl(var(--accent)/0.15)] text-white"
-                    : "border-white/10 bg-white/[0.03] text-zinc-400 hover:border-white/20 hover:text-white"
+                    ? "border-[hsl(var(--accent)/0.6)] bg-[hsl(var(--accent)/0.15)] text-heading"
+                    : "border-tint/10 bg-tint/[0.03] text-muted hover:border-tint/20 hover:text-heading"
                 }`}
               >
-                {platform} <span className="text-zinc-500 ml-1">({count})</span>
+                {platform} <span className="text-subtle ml-1">({count})</span>
               </button>
             );
           })}
@@ -108,8 +108,8 @@ export function LscAppsRepository() {
               onClick={() => setSelectedCategory(cat)}
               className={`rounded-full border px-3.5 py-1.5 text-xs font-semibold transition-all ${
                 active
-                  ? "border-white/30 bg-white text-zinc-950"
-                  : "border-white/10 bg-white/[0.035] text-zinc-400 hover:border-white/20 hover:text-white"
+                  ? "border-tint/30 bg-tint text-inverse"
+                  : "border-tint/10 bg-tint/[0.035] text-muted hover:border-tint/20 hover:text-heading"
               }`}
             >
               {cat}
@@ -119,11 +119,11 @@ export function LscAppsRepository() {
       </div>
 
       {/* Status Row */}
-      <div className="flex items-center justify-between text-xs text-zinc-400">
+      <div className="flex items-center justify-between text-xs text-muted">
         <span className="inline-flex items-center gap-2 font-medium">
           <Globe size={14} className="text-[hsl(var(--accent))]" />
-          Showing <strong className="text-white">{visibleApps.length}</strong> of{" "}
-          <strong className="text-white">{filteredApps.length}</strong> matching live apps (
+          Showing <strong className="text-heading">{visibleApps.length}</strong> of{" "}
+          <strong className="text-heading">{filteredApps.length}</strong> matching live apps (
           {lscApps.length} total across Netlify, Vercel &amp; Lovable)
         </span>
         {isFiltered && (
@@ -143,7 +143,7 @@ export function LscAppsRepository() {
 
       {/* Apps Grid */}
       {visibleApps.length === 0 ? (
-        <div className="rounded-lg border border-white/10 bg-white/[0.03] p-10 text-center text-sm text-zinc-400">
+        <div className="rounded-lg border border-tint/10 bg-tint/[0.03] p-10 text-center text-sm text-muted">
           No apps match your current filter.
         </div>
       ) : (
@@ -154,29 +154,29 @@ export function LscAppsRepository() {
               href={app.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="group flex flex-col justify-between rounded-lg border border-white/10 bg-white/[0.035] p-4 transition-all duration-300 hover:-translate-y-0.5 hover:border-white/25 hover:bg-white/[0.06]"
+              className="group flex flex-col justify-between rounded-lg border border-tint/10 bg-tint/[0.035] p-4 transition-all duration-300 hover:-translate-y-0.5 hover:border-tint/25 hover:bg-tint/[0.06]"
             >
               <div className="space-y-2.5">
                 <div className="flex items-center justify-between gap-2">
-                  <span className="rounded-md border border-white/10 bg-zinc-950/80 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-zinc-400">
+                  <span className="rounded-md border border-tint/10 bg-panel-deep/80 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-muted">
                     {app.category}
                   </span>
                   <span
                     className={`rounded-md border px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider ${
                       app.platform === "Netlify"
-                        ? "border-teal-400/25 bg-teal-400/10 text-teal-300"
+                        ? "border-teal-400/25 bg-teal-400/10 text-badge-teal"
                         : app.platform === "Lovable"
-                          ? "border-rose-400/25 bg-rose-400/10 text-rose-300"
-                          : "border-zinc-400/25 bg-white/10 text-zinc-200"
+                          ? "border-rose-400/25 bg-rose-400/10 text-badge-rose"
+                          : "border-zinc-400/25 bg-tint/10 text-soft"
                     }`}
                   >
                     {app.platform}
                   </span>
                 </div>
-                <h3 className="font-display text-sm font-bold tracking-tight text-white group-hover:text-[hsl(var(--accent))] transition-colors">
+                <h3 className="font-display text-sm font-bold tracking-tight text-heading group-hover:text-[hsl(var(--accent))] transition-colors">
                   {app.title}
                 </h3>
-                <p className="truncate text-[11px] font-mono text-zinc-500">{app.url.replace("https://", "")}</p>
+                <p className="truncate text-[11px] font-mono text-subtle">{app.url.replace("https://", "")}</p>
               </div>
               <span className="mt-4 inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-[hsl(var(--accent))]">
                 Open Live App
@@ -196,7 +196,7 @@ export function LscAppsRepository() {
           <button
             type="button"
             onClick={() => setShowAll((prev) => !prev)}
-            className="inline-flex items-center gap-2 rounded-lg border border-white/15 bg-white/[0.05] px-6 py-3 text-xs font-bold uppercase tracking-wider text-zinc-200 transition-all hover:border-white/30 hover:bg-white/10 hover:text-white"
+            className="inline-flex items-center gap-2 rounded-lg border border-tint/15 bg-tint/[0.05] px-6 py-3 text-xs font-bold uppercase tracking-wider text-soft transition-all hover:border-tint/30 hover:bg-tint/10 hover:text-heading"
           >
             {showAll
               ? `Show Fewer Apps`

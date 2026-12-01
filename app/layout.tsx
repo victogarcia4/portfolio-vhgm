@@ -34,7 +34,14 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${outfit.variable} ${inter.variable} scroll-smooth dark`}>
+    <html lang="en" data-theme="dark" suppressHydrationWarning className={`${outfit.variable} ${inter.variable} scroll-smooth dark`}>
+      <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `try{if(localStorage.getItem("vhgm-theme")==="light"){document.documentElement.dataset.theme="light";document.documentElement.classList.remove("dark")}}catch{}`,
+          }}
+        />
+      </head>
       <body className="min-h-screen antialiased">
         {children}
       </body>

@@ -8,7 +8,7 @@ import { MapPin, CalendarBlank, Circle } from "@phosphor-icons/react";
 export function Timeline() {
   return (
     <div className="relative mx-auto max-w-5xl px-4 py-8">
-      <div className="absolute left-4 md:left-1/2 top-0 bottom-0 w-[1px] bg-gradient-to-b from-transparent via-white/15 to-transparent" />
+      <div className="absolute left-4 md:left-1/2 top-0 bottom-0 w-[1px] bg-gradient-to-b from-transparent via-tint/15 to-transparent" />
 
       <div className="space-y-10">
         {experiences.map((exp, idx) => {
@@ -22,7 +22,7 @@ export function Timeline() {
               transition={{ duration: 0.6, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
               className="group relative flex flex-col md:flex-row items-stretch"
             >
-              <div className="absolute left-[9px] md:left-1/2 top-5 -translate-x-[4px] md:-translate-x-1/2 z-10 rounded-full bg-[hsl(var(--background))] p-1.5 ring-1 ring-white/10">
+              <div className="absolute left-[9px] md:left-1/2 top-5 -translate-x-[4px] md:-translate-x-1/2 z-10 rounded-full bg-[hsl(var(--background))] p-1.5 ring-1 ring-tint/10">
                 <Circle size={10} weight="fill" className="text-[hsl(var(--accent))] transition-colors group-hover:text-[hsl(var(--accent-2))]" />
               </div>
 
@@ -51,20 +51,20 @@ export function Timeline() {
 
 function TimelineCard({ exp, align }: { exp: Experience; align: "left" | "right" }) {
   return (
-    <div className={`rounded-lg border border-white/10 bg-white/[0.035] p-5 shadow-2xl shadow-black/10 transition-all duration-300 hover:border-white/20 hover:bg-white/[0.055] ${align === "right" ? "md:text-right" : "md:text-left"}`}>
+    <div className={`rounded-lg border border-tint/10 bg-tint/[0.035] p-5 shadow-2xl shadow-black/10 transition-all duration-300 hover:border-tint/20 hover:bg-tint/[0.055] ${align === "right" ? "md:text-right" : "md:text-left"}`}>
       <div className={`mb-4 flex flex-col ${align === "right" ? "md:items-end" : "md:items-start"}`}>
         <span className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-[hsl(var(--accent))] mb-2">
           <CalendarBlank size={12} />
           {exp.period}
         </span>
-        <h3 className="font-display text-lg font-bold text-white tracking-tight mb-1">{exp.role}</h3>
-        <span className="text-sm font-semibold text-zinc-300 mb-2">{exp.institution}</span>
-        <span className="inline-flex items-center gap-1 text-xs text-zinc-500">
+        <h3 className="font-display text-lg font-bold text-heading tracking-tight mb-1">{exp.role}</h3>
+        <span className="text-sm font-semibold text-copy mb-2">{exp.institution}</span>
+        <span className="inline-flex items-center gap-1 text-xs text-subtle">
           <MapPin size={12} />
           {exp.location}
         </span>
       </div>
-      <ul className={`space-y-2 text-xs text-zinc-400 font-medium leading-relaxed list-none p-0 m-0 ${align === "right" ? "md:text-right" : "md:text-left"}`}>
+      <ul className={`space-y-2 text-xs text-muted font-medium leading-relaxed list-none p-0 m-0 ${align === "right" ? "md:text-right" : "md:text-left"}`}>
         {exp.highlights.map((highlight: string, idx: number) => (
           <li key={idx} className="relative">
             {highlight}

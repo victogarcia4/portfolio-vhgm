@@ -3,6 +3,10 @@
 - **Live site:** https://portfolio-vhgm.netlify.app
 - **Netlify project:** https://app.netlify.com/projects/portfolio-vhgm
 
+## Color themes
+
+Dark mode is the default, including when the device prefers a light theme. Use the sun/moon toggle beside Quick CV to switch to light or dark mode. The choice is saved in browser storage and restored before the page paints; the toggle also works when storage is blocked. The theme covers the page, navigation, app filters, contact form, and resume modal.
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started

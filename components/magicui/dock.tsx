@@ -25,7 +25,7 @@ export function Dock({ items, className }: DockProps) {
       onMouseMove={(e) => mouseX.set(e.pageX)}
       onMouseLeave={() => mouseX.set(Infinity)}
       className={cn(
-        "flex h-16 items-end gap-4 rounded-lg border border-white/10 bg-[hsl(var(--surface)/0.72)] px-4 pb-3 shadow-2xl backdrop-blur-md",
+        "flex h-16 items-end gap-2 sm:gap-4 rounded-lg border border-tint/10 bg-[hsl(var(--surface)/0.72)] px-3 sm:px-4 pb-3 shadow-2xl backdrop-blur-md",
         className
       )}
     >
@@ -70,7 +70,7 @@ function DockIcon({
       return (
         <a
           href={item.href}
-          className="flex h-full w-full items-center justify-center rounded-full text-zinc-400 hover:text-white transition-colors"
+          className="flex h-full w-full items-center justify-center rounded-full text-muted hover:text-heading transition-colors"
           title={item.label}
         >
           {item.icon}
@@ -80,7 +80,7 @@ function DockIcon({
     return (
       <button
         onClick={item.onClick}
-        className="flex h-full w-full items-center justify-center rounded-full text-zinc-400 hover:text-white transition-colors"
+        className="flex h-full w-full items-center justify-center rounded-full text-muted hover:text-heading transition-colors"
         title={item.label}
       >
         {item.icon}
@@ -92,7 +92,7 @@ function DockIcon({
     <motion.div
       ref={ref}
       style={{ width, height }}
-      className="relative flex items-center justify-center rounded-lg bg-zinc-950/80 border border-white/10 hover:border-white/20 transition-colors"
+      className="relative flex items-center justify-center rounded-lg bg-panel-deep/80 border border-tint/10 hover:border-tint/20 transition-colors"
     >
       {renderIcon()}
     </motion.div>

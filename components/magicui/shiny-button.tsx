@@ -31,8 +31,8 @@ export function ShinyButton({ children, className, ...props }: ShinyButtonProps)
         },
       }}
       className={cn(
-        "relative rounded-lg px-6 py-3 font-semibold text-white transition-all duration-300",
-        "bg-zinc-900 border border-zinc-800 hover:border-zinc-700 shadow-lg hover:shadow-xl",
+        "relative rounded-lg px-6 py-3 font-semibold text-heading transition-all duration-300",
+        "bg-panel border border-panel-border hover:border-panel-border-hover shadow-lg hover:shadow-xl",
         "radial-gradient",
         className
       )}
@@ -42,7 +42,7 @@ export function ShinyButton({ children, className, ...props }: ShinyButtonProps)
           "radial-gradient(ellipse 80% 50% at 50% -20%,rgba(120,119,198,0.3),rgba(255,255,255,0))",
       }}
     >
-      <span className="relative z-10 block text-sm tracking-wide uppercase font-bold text-neutral-100">
+      <span className="relative z-10 block text-sm tracking-wide uppercase font-bold text-button-label">
         {children}
       </span>
       <span
