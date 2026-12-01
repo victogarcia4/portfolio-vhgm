@@ -65,7 +65,7 @@ Pedagogy is grounded in Clinical Spotlighting - linking anatomical and physiolog
     "22 peer-reviewed publications across medical and health science topics.",
     "BIOL 2401, BIOL 2402, BIOL 1408, NURS 1523, and NURS 2514 (Nursing) instruction for nursing-track and allied health students.",
     "CEO of 48hours.live and Edunexia, building rapid AI-powered web systems.",
-    "Digital curator and AI expert practice launched in January 2026.",
+    "Digital curator and AI expert practice launched in December 2024.",
     "Bilingual English/Spanish support for diverse and first-generation student populations.",
   ],
 };
@@ -133,7 +133,7 @@ export const experiences: Experience[] = [
     role: "Digital Curator & AI Expert",
     institution: "Independent Practice",
     location: "Houston, Texas / Remote",
-    period: "01/2026 - Present",
+    period: "12-2024 to Present",
     highlights: [
       "Curate AI tools, educational systems, and digital workflows for clinicians, educators, founders, and small teams.",
       "Design practical AI implementation paths that connect domain expertise, brand positioning, automation, and measurable user outcomes.",

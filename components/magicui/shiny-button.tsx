@@ -50,7 +50,7 @@ export function ShinyButton({ children, className, ...props }: ShinyButtonProps)
         style={{
           content: '""',
           background:
-            "linear-gradient(to right, rgba(255,255,255,0) 0%, rgba(255,255,255,0.4) 50%, rgba(255,255,255,0) 100%)",
+            "linear-gradient(to right, rgba(255,255,255,0) 0%, rgba(255,255,255,0.2) 50%, rgba(255,255,255,0) 100%)",
           maskImage: "linear-gradient(black, black)",
           WebkitMaskImage: "linear-gradient(black, black)",
           maskComposite: "exclude",

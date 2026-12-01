@@ -14,7 +14,7 @@
   --heading: #ffffff;
   --copy: #d4d4d8;
   --soft: #e4e4e7;
-  --subtle: #71717a;
+  --subtle: #a1a1aa;
   --tint: #ffffff;
   --panel: #18181b;
   --panel-deep: #09090b;
@@ -41,7 +41,7 @@
   --heading: #172033;
   --copy: #334155;
   --soft: #263449;
-  --subtle: #586579;
+  --subtle: #4b596c;
   --tint: #172033;
   --panel: #edf1f7;
   --panel-deep: #ffffff;
@@ -86,6 +86,12 @@
 
 .theme-to-light {
   display: inline-flex;
+}
+
+.theme-changing *,
+.theme-changing *::before,
+.theme-changing *::after {
+  transition: none !important;
 }
 
 .theme-to-dark {
@@ -164,6 +170,12 @@ h4,
 ::selection {
   background-color: hsl(var(--accent) / 0.22);
   color: hsl(var(--foreground));
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--subtle);
+  opacity: 1;
 }
 
 /* Print Optimization for Resume */

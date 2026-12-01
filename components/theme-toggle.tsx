@@ -6,8 +6,12 @@ export function ThemeToggle() {
   function toggleTheme() {
     const root = document.documentElement;
     const theme = root.dataset.theme === "light" ? "dark" : "light";
+    root.classList.add("theme-changing");
     root.dataset.theme = theme;
     root.classList.toggle("dark", theme === "dark");
+    // Apply both text and background colors together, without an unreadable fade.
+    void root.offsetHeight;
+    requestAnimationFrame(() => root.classList.remove("theme-changing"));
 
     try {
       localStorage.setItem("vhgm-theme", theme);
