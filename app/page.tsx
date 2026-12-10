@@ -12,6 +12,7 @@ import {
   Sparkle,
   User,
   BookOpen,
+  Notebook,
   InstagramLogo,
   LinkedinLogo,
   ArrowSquareOut
@@ -22,6 +23,7 @@ import { RetroGrid } from "@/components/magicui/retro-grid";
 import { ShinyButton } from "@/components/magicui/shiny-button";
 import { BentoGrid } from "@/components/bento-grid";
 import { LscAppsRepository } from "@/components/lsc-apps-repository";
+import { PublicNotebookShowcase } from "@/components/public-notebook-showcase";
 import { Timeline } from "@/components/timeline";
 import { ResumeModal } from "@/components/resume-modal";
 import { ThemeToggle } from "@/components/theme-toggle";
@@ -60,6 +62,7 @@ export default function Home() {
     { label: "Selected Works", icon: <Briefcase size={20} />, onClick: () => document.getElementById("works")?.scrollIntoView({ behavior: "smooth" }) },
     { label: "Free Apps", icon: <Sparkle size={20} />, onClick: () => document.getElementById("free-apps")?.scrollIntoView({ behavior: "smooth" }) },
     { label: "All Apps", icon: <BookOpen size={20} />, onClick: () => document.getElementById("lsc-apps")?.scrollIntoView({ behavior: "smooth" }) },
+    { label: "NotebookLM", icon: <Notebook size={20} aria-hidden="true" />, href: "#notebooklm" },
     { label: "Experience", icon: <GraduationCap size={20} />, onClick: () => document.getElementById("experience")?.scrollIntoView({ behavior: "smooth" }) },
     { label: "Contact", icon: <EnvelopeSimple size={20} />, onClick: () => document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" }) }
   ];
@@ -106,6 +109,7 @@ export default function Home() {
             <a href="#works" className="hover:text-heading transition-colors">Selected Works</a>
             <a href="#free-apps" className="hover:text-heading transition-colors">Free Apps</a>
             <a href="#lsc-apps" className="hover:text-heading transition-colors">All Apps</a>
+            <a href="#notebooklm" className="hover:text-heading transition-colors">NotebookLM</a>
             <a href="#experience" className="hover:text-heading transition-colors">Experience</a>
             <a href="#contact" className="hover:text-heading transition-colors">Contact</a>
           </div>
@@ -283,6 +287,8 @@ export default function Home() {
         <LscAppsRepository />
       </motion.section>
 
+      <PublicNotebookShowcase />
+
       {/* Tech Stack Marquee Section */}
       <motion.section {...sectionMotion} className="relative z-10 border-y border-tint/10 bg-tint/[0.025] py-16 overflow-hidden">
         <div className="max-w-7xl mx-auto px-6 md:px-12 mb-8 text-center">
@@ -442,7 +448,7 @@ export default function Home() {
 
       {/* Floating Bottom Navigation Dock */}
       <div className="fixed bottom-6 left-1/2 -translate-x-1/2 z-50">
-        <Dock items={dockItems} />
+        <Dock items={dockItems} className="max-[390px]:gap-0.5 max-[390px]:px-1" />
       </div>
 
       {/* ATS Quick-View Resume Modal */}
