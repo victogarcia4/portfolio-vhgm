@@ -6,7 +6,11 @@ export type LscAppCategory =
   | "BIOL 1408"
   | "Nursing (N1 / N3)"
   | "Lab Practicals & Exams"
-  | "LSC-NH & AI Initiatives";
+  | "LSC-NH & AI Initiatives"
+  | "Faculty Development & Teaching Tools"
+  | "Clinical & Health Tools"
+  | "AI, Productivity & Creative Tools"
+  | "Business & Client Websites";
 
 export interface LscApp {
   slug: string;
@@ -23,9 +27,62 @@ export const lscAppCategories: LscAppCategory[] = [
   "Nursing (N1 / N3)",
   "Lab Practicals & Exams",
   "LSC-NH & AI Initiatives",
+  "Faculty Development & Teaching Tools",
+  "Clinical & Health Tools",
+  "AI, Productivity & Creative Tools",
+  "Business & Client Websites",
 ];
 
 export const lscApps: LscApp[] = [
+  // Netlify catalog additions reviewed December 10, 2026.
+  {"slug": "dr-victor-garcia-nursing-math-manual", "title": "Nursing Math Interactive Manual", "url": "https://dr-victor-garcia-nursing-math-manual.netlify.app/", "platform": "Netlify", "category": "Nursing (N1 / N3)"},
+  {"slug": "dr-garcia-nursing-math-practice", "title": "Nursing Math Practice", "url": "https://dr-garcia-nursing-math-practice.netlify.app/", "platform": "Netlify", "category": "Nursing (N1 / N3)"},
+  {"slug": "dr-garcia-interactive-atlas", "title": "Interactive Human Anatomy Atlas (Demo)", "url": "https://dr-garcia-interactive-atlas.netlify.app/", "platform": "Netlify", "category": "BIOL 2401 (A&P I)"},
+  // Public Netlify catalog additions reviewed December 4, 2026.
+  {"slug": "lsc-nh-biology-update-for-nurses", "title": "Science to Nursing: Curriculum Alignment", "url": "https://lsc-nh-biology-update-for-nurses.netlify.app/", "platform": "Netlify", "category": "LSC-NH & AI Initiatives"},
+  {"slug": "dr-garcia-muscle-contraction", "title": "Muscle Contraction", "url": "https://dr-garcia-muscle-contraction.netlify.app/", "platform": "Netlify", "category": "BIOL 2401 (A&P I)"},
+  {"slug": "lsc-biol2402-study-guide", "title": "BIOL 2402 Final Exam Study Guide", "url": "https://lsc-biol2402-study-guide.netlify.app/", "platform": "Netlify", "category": "BIOL 2402 (A&P II)"},
+  {"slug": "lsc-biol2401-study-guide", "title": "BIOL 2401 Final Exam Study Guide – Anatomy & Physiology I", "url": "https://lsc-biol2401-study-guide.netlify.app/", "platform": "Netlify", "category": "BIOL 2401 (A&P I)"},
+  {"slug": "how-the-joints-move", "title": "How the Joints Move", "url": "https://how-the-joints-move.netlify.app/", "platform": "Netlify", "category": "BIOL 2401 (A&P I)"},
+  {"slug": "scaling-factor", "title": "Scaling Factor Consulting", "url": "https://scaling-factor.netlify.app/", "platform": "Netlify", "category": "Business & Client Websites"},
+  {"slug": "notebooklm-workshop-class", "title": "From Paper to Pixel: Mastering NotebookLM", "url": "https://notebooklm-workshop-class.netlify.app/", "platform": "Netlify", "category": "Faculty Development & Teaching Tools"},
+  {"slug": "100-use-cases-notebooklm-in-education", "title": "100 NotebookLM Use Cases in Education", "url": "https://100-use-cases-notebooklm-in-education.netlify.app/", "platform": "Netlify", "category": "Faculty Development & Teaching Tools"},
+  {"slug": "vitruvius-prospector-ia", "title": "Prospector IA", "url": "https://vitruvius-prospector-ia.netlify.app/", "platform": "Netlify", "category": "AI, Productivity & Creative Tools"},
+  {"slug": "mitos-y-real-tx-tdah-gabyneuropedia", "title": "ADHD Myths and Facts: Interactive Poster", "url": "https://mitos-y-real-tx-tdah-gabyneuropedia.netlify.app/", "platform": "Netlify", "category": "Clinical & Health Tools"},
+  {"slug": "legendary-stroopwafel-4dd334", "title": "ADHD Tracker: Interactive Manual", "url": "https://legendary-stroopwafel-4dd334.netlify.app/", "platform": "Netlify", "category": "Clinical & Health Tools"},
+  {"slug": "gaby-neuropedia", "title": "GabyNeuroPedia: Pediatric Neurology", "url": "https://gaby-neuropedia.netlify.app/", "platform": "Netlify", "category": "Business & Client Websites"},
+  {"slug": "ai-attribution-scorer", "title": "AI Attribution & Intervention Scorer", "url": "https://ai-attribution-scorer.netlify.app/", "platform": "Netlify", "category": "Faculty Development & Teaching Tools"},
+  {"slug": "flipping-classroom-dr-murray", "title": "Flipping Human Anatomy & Physiology", "url": "https://flipping-classroom-dr-murray.netlify.app/", "platform": "Netlify", "category": "Faculty Development & Teaching Tools"},
+  {"slug": "ai-attribution-scorer-card", "title": "AI Attribution Scorer: Reference Card", "url": "https://ai-attribution-scorer-card.netlify.app/", "platform": "Netlify", "category": "Faculty Development & Teaching Tools"},
+  {"slug": "vansbakerytx-web", "title": "Van’s Bakery TX: Bakery and Academy", "url": "https://vansbakerytx-web.netlify.app/", "platform": "Netlify", "category": "Business & Client Websites"},
+  {"slug": "mima-bakery-website", "title": "Mima Bakery: Dessert Website", "url": "https://mima-bakery-website.netlify.app/", "platform": "Netlify", "category": "Business & Client Websites"},
+  {"slug": "rubricreator", "title": "Automatic Rubric Generator", "url": "https://rubricreator.netlify.app/", "platform": "Netlify", "category": "Faculty Development & Teaching Tools"},
+  {"slug": "f2g-digital-card", "title": "F2G Digital: Business Card", "url": "https://f2g-digital-card.netlify.app/", "platform": "Netlify", "category": "Business & Client Websites"},
+  {"slug": "f2g-proposal-gen", "title": "F2G Digital: Proposal Generator", "url": "https://f2g-proposal-gen.netlify.app/", "platform": "Netlify", "category": "AI, Productivity & Creative Tools"},
+  {"slug": "48h-live", "title": "48h Studio: Bilingual Digital Card", "url": "https://48h-live.netlify.app/", "platform": "Netlify", "category": "Business & Client Websites"},
+  {"slug": "edunexia-proposal-generator-en", "title": "EduNexIA Proposal Generator (English)", "url": "https://edunexia-proposal-generator-en.netlify.app/", "platform": "Netlify", "category": "AI, Productivity & Creative Tools"},
+  {"slug": "edunexia-proposal-creator-sp", "title": "EduNexIA Proposal Generator (Spanish)", "url": "https://edunexia-proposal-creator-sp.netlify.app/", "platform": "Netlify", "category": "AI, Productivity & Creative Tools"},
+  {"slug": "kairosy", "title": "Kairos: Daily Planner", "url": "https://kairosy.netlify.app/", "platform": "Netlify", "category": "AI, Productivity & Creative Tools"},
+  {"slug": "notebook-lm-workshop", "title": "NotebookLM Faculty Workshop Guide", "url": "https://notebook-lm-workshop.netlify.app/", "platform": "Netlify", "category": "Faculty Development & Teaching Tools"},
+  {"slug": "vitruviansuite", "title": "Vitruvian Suite", "url": "https://vitruviansuite.netlify.app/", "platform": "Netlify", "category": "AI, Productivity & Creative Tools"},
+  {"slug": "hesia2", "title": "HESI A2 Practice: Lone Star College–North Harris", "url": "https://hesia2.netlify.app/", "platform": "Netlify", "category": "Lab Practicals & Exams"},
+  {"slug": "nervous-system-pearls", "title": "Nervous System Pearls", "url": "https://nervous-system-pearls.netlify.app/", "platform": "Netlify", "category": "BIOL 2401 (A&P I)"},
+  {"slug": "andes-saas-intel-factible", "title": "AndesSaaS Intel: Mining Intelligence Hub", "url": "https://andes-saas-intel-factible.netlify.app/", "platform": "Netlify", "category": "Business & Client Websites"},
+  {"slug": "andes-saas-intel", "title": "AndesSaaS Intel: Mining Market Research", "url": "https://andes-saas-intel.netlify.app/", "platform": "Netlify", "category": "Business & Client Websites"},
+  {"slug": "yt-content-generator", "title": "Content Ops: YouTube Content Generator", "url": "https://yt-content-generator.netlify.app/", "platform": "Netlify", "category": "AI, Productivity & Creative Tools"},
+  {"slug": "vitruvianvoyage", "title": "Vitruvian Voyage", "url": "https://vitruvianvoyage.netlify.app/", "platform": "Netlify", "category": "AI, Productivity & Creative Tools"},
+  {"slug": "interactiveap", "title": "Interactive 3D Anatomy", "url": "https://interactiveap.netlify.app/", "platform": "Netlify", "category": "BIOL 2401 (A&P I)"},
+  {"slug": "cv-go-anthropic", "title": "CV Go: ATS Optimizer", "url": "https://cv-go-anthropic.netlify.app/", "platform": "Netlify", "category": "AI, Productivity & Creative Tools"},
+  {"slug": "vitaltriage", "title": "Vital Signs Classifier & Unit Converter", "url": "https://vitaltriage.netlify.app/", "platform": "Netlify", "category": "Clinical & Health Tools"},
+  {"slug": "adhddayplanner", "title": "ADHD Productivity Hub", "url": "https://adhddayplanner.netlify.app/", "platform": "Netlify", "category": "AI, Productivity & Creative Tools"},
+  {"slug": "clarified", "title": "ClarifiED: Writing Enhancer", "url": "https://clarified.netlify.app/", "platform": "Netlify", "category": "AI, Productivity & Creative Tools"},
+  {"slug": "twotimestwo", "title": "Mathlanders: Multiplication Adventure", "url": "https://twotimestwo.netlify.app/", "platform": "Netlify", "category": "Faculty Development & Teaching Tools"},
+  {"slug": "vitruvianeduhub", "title": "Vitruvian EduHub: A&P Tutoring", "url": "https://vitruvianeduhub.netlify.app/", "platform": "Netlify", "category": "BIOL 2401 (A&P I)"},
+  {"slug": "notebooklmdashboard", "title": "BIOL 2401 NotebookLM Dashboard", "url": "https://notebooklmdashboard.netlify.app/", "platform": "Netlify", "category": "BIOL 2401 (A&P I)"},
+  {"slug": "membranex", "title": "MembraneX: Membrane Transport Game", "url": "https://membranex.netlify.app/", "platform": "Netlify", "category": "BIOL 2401 (A&P I)"},
+  {"slug": "soapnotebuilder", "title": "SOAP Note Builder", "url": "https://soapnotebuilder.netlify.app/", "platform": "Netlify", "category": "Clinical & Health Tools"},
+  {"slug": "yo-te-cuido-con-amor", "title": "Yo Te Cuido con Amor: Caregiver Well-Being", "url": "https://yo-te-cuido-con-amor.netlify.app/", "platform": "Netlify", "category": "Clinical & Health Tools"},
+  {"slug": "vitruvianhub", "title": "Vitruvian Hub", "url": "https://vitruvianhub.netlify.app/", "platform": "Netlify", "category": "AI, Productivity & Creative Tools"},
   {
     slug: "48hours-live",
     title: "48hours.live",

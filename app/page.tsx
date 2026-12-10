@@ -277,7 +277,7 @@ export default function Home() {
           <span className="text-xs font-bold uppercase tracking-[0.2em] text-subtle">Live Apps Repository</span>
           <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight text-heading">All Apps</h2>
           <p className="text-sm text-muted font-medium leading-relaxed">
-            Complete directory of live study guides, lab practical atlases, progress trackers, exam prep tools, and AI initiatives built for Lone Star College and beyond across Netlify, Vercel and Lovable.
+            Browse public study guides, lab atlases, nursing resources, teaching tools, and client work. Filter by category or hosting platform.
           </p>
         </div>
         <LscAppsRepository />
