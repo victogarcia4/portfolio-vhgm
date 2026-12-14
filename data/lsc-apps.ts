@@ -34,6 +34,9 @@ export const lscAppCategories: LscAppCategory[] = [
 ];
 
 export const lscApps: LscApp[] = [
+  // Netlify catalog additions reviewed December 13, 2026.
+  {"slug": "dr-garcia-fermentation", "title": "Fermentation", "url": "https://dr-garcia-fermentation.netlify.app/", "platform": "Netlify", "category": "BIOL 2401 (A&P I)"},
+  {"slug": "dr-garcia-cellular-respiration", "title": "Cellular Respiration", "url": "https://dr-garcia-cellular-respiration.netlify.app/", "platform": "Netlify", "category": "BIOL 2401 (A&P I)"},
   // Netlify catalog additions reviewed December 10, 2026.
   {"slug": "dr-victor-garcia-nursing-math-manual", "title": "Nursing Math Interactive Manual", "url": "https://dr-victor-garcia-nursing-math-manual.netlify.app/", "platform": "Netlify", "category": "Nursing (N1 / N3)"},
   {"slug": "dr-garcia-nursing-math-practice", "title": "Nursing Math Practice", "url": "https://dr-garcia-nursing-math-practice.netlify.app/", "platform": "Netlify", "category": "Nursing (N1 / N3)"},
