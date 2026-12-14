@@ -34,6 +34,15 @@ export const lscAppCategories: LscAppCategory[] = [
 ];
 
 export const lscApps: LscApp[] = [
+  // Public Netlify apps reviewed December 14, 2026.
+  {"slug": "dr-garcia-cell-organelles", "title": "Cell Organelles", "url": "https://dr-garcia-cell-organelles.netlify.app/", "platform": "Netlify", "category": "BIOL 2401 (A&P I)"},
+  {"slug": "dr-garcia-membrane-transport", "title": "Membrane Transport", "url": "https://dr-garcia-membrane-transport.netlify.app/", "platform": "Netlify", "category": "BIOL 2401 (A&P I)"},
+  {"slug": "dr-garcia-composite-cell", "title": "Chapter 3: Cells", "url": "https://dr-garcia-composite-cell.netlify.app/", "platform": "Netlify", "category": "BIOL 2401 (A&P I)"},
+  {"slug": "dr-garcia-cell-cycle", "title": "Cell Cycle", "url": "https://dr-garcia-cell-cycle.netlify.app/", "platform": "Netlify", "category": "BIOL 2401 (A&P I)"},
+  {"slug": "dr-garcia-dna-replication", "title": "DNA Replication", "url": "https://dr-garcia-dna-replication.netlify.app/", "platform": "Netlify", "category": "BIOL 2401 (A&P I)"},
+  {"slug": "dr-garcia-cellular-reactions", "title": "Chapter 4: Metabolism", "url": "https://dr-garcia-cellular-reactions.netlify.app/", "platform": "Netlify", "category": "BIOL 2401 (A&P I)"},
+  {"slug": "dr-garcia-dna-versus-rna", "title": "DNA versus RNA", "url": "https://dr-garcia-dna-versus-rna.netlify.app/", "platform": "Netlify", "category": "BIOL 2401 (A&P I)"},
+  {"slug": "dr-garcia-protein-synthesis", "title": "Protein Synthesis", "url": "https://dr-garcia-protein-synthesis.netlify.app/", "platform": "Netlify", "category": "BIOL 2401 (A&P I)"},
   // Netlify catalog additions reviewed December 13, 2026.
   {"slug": "dr-garcia-fermentation", "title": "Fermentation", "url": "https://dr-garcia-fermentation.netlify.app/", "platform": "Netlify", "category": "BIOL 2401 (A&P I)"},
   {"slug": "dr-garcia-cellular-respiration", "title": "Cellular Respiration", "url": "https://dr-garcia-cellular-respiration.netlify.app/", "platform": "Netlify", "category": "BIOL 2401 (A&P I)"},
