@@ -34,6 +34,16 @@ export const lscAppCategories: LscAppCategory[] = [
 ];
 
 export const lscApps: LscApp[] = [
+  // Chapter 1 and 2 apps verified December 14, 2026.
+  {"slug": "dr-garcia-intro-to-ap", "title": "Chapter 1: Introduction to Anatomy & Physiology", "url": "https://dr-garcia-intro-to-ap.netlify.app/", "platform": "Netlify", "category": "BIOL 2401 (A&P I)"},
+  {"slug": "dr-garcia-anatomical-terminology", "title": "Anatomical Terminology", "url": "https://dr-garcia-anatomical-terminology.netlify.app/", "platform": "Netlify", "category": "BIOL 2401 (A&P I)"},
+  {"slug": "dr-garcia-organ-systems-structure-and-functions", "title": "Organ Systems: Structure and Functions", "url": "https://dr-garcia-organ-systems-structure-and-functions.netlify.app/", "platform": "Netlify", "category": "BIOL 2401 (A&P I)"},
+  {"slug": "dr-garcia-homeostasis-and-mechanisms", "title": "Homeostasis and Its Mechanisms", "url": "https://dr-garcia-homeostasis-and-mechanisms.netlify.app/", "platform": "Netlify", "category": "BIOL 2401 (A&P I)"},
+  {"slug": "dr-garcia-human-levels-of-organization", "title": "Levels of Organization of the Human Body", "url": "https://dr-garcia-human-levels-of-organization.netlify.app/", "platform": "Netlify", "category": "BIOL 2401 (A&P I)"},
+  {"slug": "dr-garcia-chemical-level-of-life", "title": "Chapter 2: The Chemical Level of Life", "url": "https://dr-garcia-chemical-level-of-life.netlify.app/", "platform": "Netlify", "category": "BIOL 2401 (A&P I)"},
+  {"slug": "dr-garcia-biomolecules-structure-and-functions", "title": "Biomolecules: Structure and Functions", "url": "https://dr-garcia-biomolecules-structure-and-functions.netlify.app/", "platform": "Netlify", "category": "BIOL 2401 (A&P I)"},
+  {"slug": "dr-garcia-ph-and-acid-base-balance", "title": "pH and Acid–Base Balance", "url": "https://dr-garcia-ph-and-acid-base-balance.netlify.app/", "platform": "Netlify", "category": "BIOL 2401 (A&P I)"},
+  {"slug": "dr-garcia-atomic-bonding", "title": "Bonding of Atoms", "url": "https://dr-garcia-atomic-bonding.netlify.app/", "platform": "Netlify", "category": "BIOL 2401 (A&P I)"},
   // Public Netlify apps reviewed December 14, 2026.
   {"slug": "dr-garcia-cell-organelles", "title": "Cell Organelles", "url": "https://dr-garcia-cell-organelles.netlify.app/", "platform": "Netlify", "category": "BIOL 2401 (A&P I)"},
   {"slug": "dr-garcia-membrane-transport", "title": "Membrane Transport", "url": "https://dr-garcia-membrane-transport.netlify.app/", "platform": "Netlify", "category": "BIOL 2401 (A&P I)"},
