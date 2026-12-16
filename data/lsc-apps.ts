@@ -4,6 +4,7 @@ export type LscAppCategory =
   | "BIOL 2401 (A&P I)"
   | "BIOL 2402 (A&P II)"
   | "BIOL 1408"
+  | "Spring 2027 Course Trackers"
   | "Nursing (N1 / N3)"
   | "Lab Practicals & Exams"
   | "LSC-NH & AI Initiatives"
@@ -24,6 +25,7 @@ export const lscAppCategories: LscAppCategory[] = [
   "BIOL 2401 (A&P I)",
   "BIOL 2402 (A&P II)",
   "BIOL 1408",
+  "Spring 2027 Course Trackers",
   "Nursing (N1 / N3)",
   "Lab Practicals & Exams",
   "LSC-NH & AI Initiatives",
@@ -34,6 +36,28 @@ export const lscAppCategories: LscAppCategory[] = [
 ];
 
 export const lscApps: LscApp[] = [
+  // Public Netlify apps and course calendars reviewed December 15, 2026.
+  {"slug": "tracker-2404-1501-sp27", "title": "BIOL 2404 Section 1501 — Spring 2027 Schedule Tracker", "url": "https://tracker-2404-1501-sp27.netlify.app/", "platform": "Netlify", "category": "Spring 2027 Course Trackers"},
+  {"slug": "tracker-2401-1501-sp27", "title": "BIOL 2401 Section 1501 — Spring 2027 Schedule Tracker", "url": "https://tracker-2401-1501-sp27.netlify.app/", "platform": "Netlify", "category": "Spring 2027 Course Trackers"},
+  {"slug": "tracker-2401-1201-sp27", "title": "BIOL 2401 Section 1201 — Spring 2027 Schedule Tracker", "url": "https://tracker-2401-1201-sp27.netlify.app/", "platform": "Netlify", "category": "Spring 2027 Course Trackers"},
+  {"slug": "tracker-2401-1101-sp27", "title": "BIOL 2401 Section 1101 — Spring 2027 Schedule Tracker", "url": "https://tracker-2401-1101-sp27.netlify.app/", "platform": "Netlify", "category": "Spring 2027 Course Trackers"},
+  {"slug": "tracker-2401-1x01-sp27", "title": "BIOL 2401 Section 1X01 — Spring 2027 Schedule Tracker", "url": "https://tracker-2401-1x01-sp27.netlify.app/", "platform": "Netlify", "category": "Spring 2027 Course Trackers"},
+  {"slug": "dr-garcia-joint-disorders", "title": "Common Joint Disorders", "url": "https://dr-garcia-joint-disorders.netlify.app/", "platform": "Netlify", "category": "BIOL 2401 (A&P I)"},
+  {"slug": "dr-garcia-joint-classification", "title": "Joint Classification", "url": "https://dr-garcia-joint-classification.netlify.app/", "platform": "Netlify", "category": "BIOL 2401 (A&P I)"},
+  {"slug": "dr-garcia-arthritis", "title": "Arthritis", "url": "https://dr-garcia-arthritis.netlify.app/", "platform": "Netlify", "category": "BIOL 2401 (A&P I)"},
+  {"slug": "dr-garcia-synovial-joints", "title": "Synovial Joints and Movement", "url": "https://dr-garcia-synovial-joints.netlify.app/", "platform": "Netlify", "category": "BIOL 2401 (A&P I)"},
+  {"slug": "dr-garcia-bones-and-joints", "title": "Skeletal System: Bones and Joints", "url": "https://dr-garcia-bones-and-joints.netlify.app/", "platform": "Netlify", "category": "BIOL 2401 (A&P I)"},
+  {"slug": "dr-garcia-osteoporosis", "title": "Osteoporosis", "url": "https://dr-garcia-osteoporosis.netlify.app/", "platform": "Netlify", "category": "BIOL 2401 (A&P I)"},
+  {"slug": "dr-garcia-fracture-healing", "title": "Fracture Healing", "url": "https://dr-garcia-fracture-healing.netlify.app/", "platform": "Netlify", "category": "BIOL 2401 (A&P I)"},
+  {"slug": "dr-garcia-calcium-homeostasis", "title": "Calcium Homeostasis", "url": "https://dr-garcia-calcium-homeostasis.netlify.app/", "platform": "Netlify", "category": "BIOL 2401 (A&P I)"},
+  {"slug": "dr-garcia-bone-formation", "title": "Bone Formation", "url": "https://dr-garcia-bone-formation.netlify.app/", "platform": "Netlify", "category": "BIOL 2401 (A&P I)"},
+  {"slug": "dr-garcia-integumentary-system", "title": "Integumentary system", "url": "https://dr-garcia-integumentary-system.netlify.app/", "platform": "Netlify", "category": "BIOL 2401 (A&P I)"},
+  {"slug": "dr-garcia-skin-accessories", "title": "Skin accessories", "url": "https://dr-garcia-skin-accessories.netlify.app/", "platform": "Netlify", "category": "BIOL 2401 (A&P I)"},
+  {"slug": "dr-garcia-sebaceous-glands-and-acne", "title": "Sebaceous glands and acne", "url": "https://dr-garcia-sebaceous-glands-and-acne.netlify.app/", "platform": "Netlify", "category": "BIOL 2401 (A&P I)"},
+  {"slug": "dr-garcia-wound-healing", "title": "Wound healing", "url": "https://dr-garcia-wound-healing.netlify.app/", "platform": "Netlify", "category": "BIOL 2401 (A&P I)"},
+  {"slug": "dr-garcia-thermoregulation", "title": "Thermoregulation", "url": "https://dr-garcia-thermoregulation.netlify.app/", "platform": "Netlify", "category": "BIOL 2401 (A&P I)"},
+  {"slug": "dr-garcia-burns-classification", "title": "Burns", "url": "https://dr-garcia-burns-classification.netlify.app/", "platform": "Netlify", "category": "BIOL 2401 (A&P I)"},
+  {"slug": "dr-garcia-tissues", "title": "Tissues", "url": "https://dr-garcia-tissues.netlify.app/", "platform": "Netlify", "category": "BIOL 2401 (A&P I)"},
   // Chapter 1 and 2 apps verified December 14, 2026.
   {"slug": "dr-garcia-intro-to-ap", "title": "Chapter 1: Introduction to Anatomy & Physiology", "url": "https://dr-garcia-intro-to-ap.netlify.app/", "platform": "Netlify", "category": "BIOL 2401 (A&P I)"},
   {"slug": "dr-garcia-anatomical-terminology", "title": "Anatomical Terminology", "url": "https://dr-garcia-anatomical-terminology.netlify.app/", "platform": "Netlify", "category": "BIOL 2401 (A&P I)"},
