@@ -36,6 +36,27 @@ export const lscAppCategories: LscAppCategory[] = [
 ];
 
 export const lscApps: LscApp[] = [
+  // Public BIOL 2401 Netlify apps reviewed December 16, 2026.
+  {"slug":"dr-garcia-motor-end-plate","title":"Myasthenia Gravis","url":"https://dr-garcia-motor-end-plate.netlify.app/","platform":"Netlify","category":"BIOL 2401 (A&P I)"},
+  {"slug":"dr-garcia-chair-challenge","title":"The Chair Challenge","url":"https://dr-garcia-chair-challenge.netlify.app/","platform":"Netlify","category":"BIOL 2401 (A&P I)"},
+  {"slug":"dr-garcia-muscle-fiber-injury","title":"Muscle Fiber Injury","url":"https://dr-garcia-muscle-fiber-injury.netlify.app/","platform":"Netlify","category":"BIOL 2401 (A&P I)"},
+  {"slug":"dr-garcia-wrist-extension","title":"Wrist Extension","url":"https://dr-garcia-wrist-extension.netlify.app/","platform":"Netlify","category":"BIOL 2401 (A&P I)"},
+  {"slug":"dr-garcia-neuronal-action-potential","title":"How a Neuron Fires","url":"https://dr-garcia-neuronal-action-potential.netlify.app/","platform":"Netlify","category":"BIOL 2401 (A&P I)"},
+  {"slug":"dr-garcia-myelin-cns-pns","title":"A Signal Slows Down","url":"https://dr-garcia-myelin-cns-pns.netlify.app/","platform":"Netlify","category":"BIOL 2401 (A&P I)"},
+  {"slug":"dr-garcia-chemical-synapse","title":"Across the Synaptic Cleft","url":"https://dr-garcia-chemical-synapse.netlify.app/","platform":"Netlify","category":"BIOL 2401 (A&P I)"},
+  {"slug":"dr-garcia-synaptic-integration","title":"Will the Neuron Fire?","url":"https://dr-garcia-synaptic-integration.netlify.app/","platform":"Netlify","category":"BIOL 2401 (A&P I)"},
+  {"slug":"dr-garcia-cerebrospinal-fluid-flow","title":"Follow the CSF","url":"https://dr-garcia-cerebrospinal-fluid-flow.netlify.app/","platform":"Netlify","category":"BIOL 2401 (A&P I)"},
+  {"slug":"dr-garcia-patellar-reflex","title":"Where Did the Reflex Break?","url":"https://dr-garcia-patellar-reflex.netlify.app/","platform":"Netlify","category":"BIOL 2401 (A&P I)"},
+  {"slug":"dr-garcia-radial-nerve-pathways","title":"Tracing the Radial Nerve","url":"https://dr-garcia-radial-nerve-pathways.netlify.app/","platform":"Netlify","category":"BIOL 2401 (A&P I)"},
+  {"slug":"dr-garcia-autonomic-heart-rate","title":"Who Sets the Pace?","url":"https://dr-garcia-autonomic-heart-rate.netlify.app/","platform":"Netlify","category":"BIOL 2401 (A&P I)"},
+  {"slug":"dr-garcia-hearing-loss-pathways","title":"One Word, Two Hearing Problems","url":"https://dr-garcia-hearing-loss-pathways.netlify.app/","platform":"Netlify","category":"BIOL 2401 (A&P I)"},
+  {"slug":"dr-garcia-touch-and-adaptation","title":"When Touch Fades","url":"https://dr-garcia-touch-and-adaptation.netlify.app/","platform":"Netlify","category":"BIOL 2401 (A&P I)"},
+  {"slug":"dr-garcia-vestibular-equilibrium","title":"A Lift or a Turn?","url":"https://dr-garcia-vestibular-equilibrium.netlify.app/","platform":"Netlify","category":"BIOL 2401 (A&P I)"},
+  {"slug":"dr-garcia-near-vision-and-accommodation","title":"Why Move the Page Away?","url":"https://dr-garcia-near-vision-and-accommodation.netlify.app/","platform":"Netlify","category":"BIOL 2401 (A&P I)"},
+  {"slug":"dr-garcia-muscular-system","title":"Muscular System","url":"https://dr-garcia-muscular-system.netlify.app/","platform":"Netlify","category":"BIOL 2401 (A&P I)"},
+  {"slug":"dr-garcia-nervous-tissue","title":"Nervous Tissue","url":"https://dr-garcia-nervous-tissue.netlify.app/","platform":"Netlify","category":"BIOL 2401 (A&P I)"},
+  {"slug":"dr-garcia-nervous-system-ii","title":"Nervous System II","url":"https://dr-garcia-nervous-system-ii.netlify.app/","platform":"Netlify","category":"BIOL 2401 (A&P I)"},
+  {"slug":"dr-garcia-somatic-and-special-senses","title":"Somatic and Special Senses","url":"https://dr-garcia-somatic-and-special-senses.netlify.app/","platform":"Netlify","category":"BIOL 2401 (A&P I)"},
   // Public Netlify apps and course calendars reviewed December 15, 2026.
   {"slug": "tracker-2404-1501-sp27", "title": "BIOL 2404 Section 1501 — Spring 2027 Schedule Tracker", "url": "https://tracker-2404-1501-sp27.netlify.app/", "platform": "Netlify", "category": "Spring 2027 Course Trackers"},
   {"slug": "tracker-2401-1501-sp27", "title": "BIOL 2401 Section 1501 — Spring 2027 Schedule Tracker", "url": "https://tracker-2401-1501-sp27.netlify.app/", "platform": "Netlify", "category": "Spring 2027 Course Trackers"},
