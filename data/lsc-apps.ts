@@ -36,6 +36,7 @@ export const lscAppCategories: LscAppCategory[] = [
 ];
 
 export const lscApps: LscApp[] = [
+  {"slug":"dr-garcia-new-ap1-question-bank","title":"BIOL 2401 Applied Question Bank","url":"https://dr-garcia-new-ap1-question-bank.netlify.app/","platform":"Netlify","category":"BIOL 2401 (A&P I)"},
   // Public BIOL 2401 Netlify apps reviewed December 16, 2026.
   {"slug":"dr-garcia-motor-end-plate","title":"Myasthenia Gravis","url":"https://dr-garcia-motor-end-plate.netlify.app/","platform":"Netlify","category":"BIOL 2401 (A&P I)"},
   {"slug":"dr-garcia-chair-challenge","title":"The Chair Challenge","url":"https://dr-garcia-chair-challenge.netlify.app/","platform":"Netlify","category":"BIOL 2401 (A&P I)"},
